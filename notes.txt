@@ -2,6 +2,7 @@ todo for another time:
 - add a vertical scrollbar on the corner to keep track of the pages, to be triggered by clicking a three horizontal line icon
 - add hover banners on some images/label redirections
 - add new receiptifys
+- update coding.html
 
 notes:
 - am currently not accepting recs for reads because my backlog is long
